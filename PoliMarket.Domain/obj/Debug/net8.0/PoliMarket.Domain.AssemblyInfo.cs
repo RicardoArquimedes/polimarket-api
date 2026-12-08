@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PoliMarket.Domain")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+716ce3cb5c7cf282c941df7ae7446ce82e6ad9b6")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6a111fdd7d54d4bdcc37a864b52aaf9d0b013c35")]
 [assembly: System.Reflection.AssemblyProductAttribute("PoliMarket.Domain")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PoliMarket.Domain")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
