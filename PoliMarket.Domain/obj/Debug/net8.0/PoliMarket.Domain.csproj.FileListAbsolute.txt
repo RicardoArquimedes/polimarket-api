@@ -22,3 +22,16 @@ C:/Users/germa/Downloads/PoliMarket_Backend_CSharp/PoliMarket/PoliMarket.Domain/
 /Users/arquimedes/projects/Actividad2/PoliMarket.Domain/obj/Debug/net8.0/PoliMarket.Domain.pdb
 /Users/arquimedes/projects/Actividad2/PoliMarket.Domain/obj/Debug/net8.0/ref/PoliMarket.Domain.dll
 /Users/arquimedes/projects/Actividad2/PoliMarket.Domain/obj/Debug/net8.0/PoliMark.D6997DE7.Up2Date
+/Users/arquimedes/projects/polimarket-api/PoliMarket.Domain/bin/Debug/net8.0/PoliMarket.Domain.deps.json
+/Users/arquimedes/projects/polimarket-api/PoliMarket.Domain/bin/Debug/net8.0/PoliMarket.Domain.dll
+/Users/arquimedes/projects/polimarket-api/PoliMarket.Domain/bin/Debug/net8.0/PoliMarket.Domain.pdb
+/Users/arquimedes/projects/polimarket-api/PoliMarket.Domain/obj/Debug/net8.0/PoliMarket.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/Users/arquimedes/projects/polimarket-api/PoliMarket.Domain/obj/Debug/net8.0/PoliMarket.Domain.AssemblyInfoInputs.cache
+/Users/arquimedes/projects/polimarket-api/PoliMarket.Domain/obj/Debug/net8.0/PoliMarket.Domain.AssemblyInfo.cs
+/Users/arquimedes/projects/polimarket-api/PoliMarket.Domain/obj/Debug/net8.0/PoliMarket.Domain.csproj.CoreCompileInputs.cache
+/Users/arquimedes/projects/polimarket-api/PoliMarket.Domain/obj/Debug/net8.0/PoliMarket.Domain.sourcelink.json
+/Users/arquimedes/projects/polimarket-api/PoliMarket.Domain/obj/Debug/net8.0/PoliMarket.Domain.dll
+/Users/arquimedes/projects/polimarket-api/PoliMarket.Domain/obj/Debug/net8.0/refint/PoliMarket.Domain.dll
+/Users/arquimedes/projects/polimarket-api/PoliMarket.Domain/obj/Debug/net8.0/PoliMarket.Domain.pdb
+/Users/arquimedes/projects/polimarket-api/PoliMarket.Domain/obj/Debug/net8.0/ref/PoliMarket.Domain.dll
+/Users/arquimedes/projects/polimarket-api/PoliMarket.Domain/obj/Debug/net8.0/PoliMark.D6997DE7.Up2Date

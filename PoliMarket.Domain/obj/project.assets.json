@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/Users/arquimedes/projects/Actividad2/PoliMarket.Domain/PoliMarket.Domain.csproj",
+      "projectUniqueName": "/Users/arquimedes/projects/polimarket-api/PoliMarket.Domain/PoliMarket.Domain.csproj",
       "projectName": "PoliMarket.Domain",
-      "projectPath": "/Users/arquimedes/projects/Actividad2/PoliMarket.Domain/PoliMarket.Domain.csproj",
+      "projectPath": "/Users/arquimedes/projects/polimarket-api/PoliMarket.Domain/PoliMarket.Domain.csproj",
       "packagesPath": "/Users/arquimedes/.nuget/packages/",
-      "outputPath": "/Users/arquimedes/projects/Actividad2/PoliMarket.Domain/obj/",
+      "outputPath": "/Users/arquimedes/projects/polimarket-api/PoliMarket.Domain/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "/Users/arquimedes/.nuget/NuGet/NuGet.Config"

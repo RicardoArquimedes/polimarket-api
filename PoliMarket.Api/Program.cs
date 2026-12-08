@@ -1,4 +1,5 @@
 using PoliMarket.Components;
+using PoliMarket.Components.Patrones;
 using PoliMarket.Domain;
 
 var builder = WebApplication.CreateBuilder(args);
@@ -80,6 +81,9 @@ app.MapPost("/api/entregas/registrar/{idEntrega}", (string idEntrega, IEntregasF
 
 app.MapGet("/api/entregas/estado/{idEntrega}", (string idEntrega, IEntregasFacade entregas) =>
     Results.Ok(new { idEntrega, estado = entregas.ConsultarEstadoEntrega(idEntrega).ToString() }));
+
+// --- Patrones GoF: ensamblaje y flujo de un pedido (unidad 4) ---
+app.MapGet("/api/patrones/demo", () => Results.Ok(PoliMarketPatronesDemo.EjecutarFlujoDePedido()));
 
 app.Run();
 

@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "/Users/arquimedes/projects/Actividad2/PoliMarket.Components/PoliMarket.Components.csproj": {}
+    "/Users/arquimedes/projects/polimarket-api/PoliMarket.Components/PoliMarket.Components.csproj": {}
   },
   "projects": {
-    "/Users/arquimedes/projects/Actividad2/PoliMarket.Components/PoliMarket.Components.csproj": {
+    "/Users/arquimedes/projects/polimarket-api/PoliMarket.Components/PoliMarket.Components.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/Users/arquimedes/projects/Actividad2/PoliMarket.Components/PoliMarket.Components.csproj",
+        "projectUniqueName": "/Users/arquimedes/projects/polimarket-api/PoliMarket.Components/PoliMarket.Components.csproj",
         "projectName": "PoliMarket.Components",
-        "projectPath": "/Users/arquimedes/projects/Actividad2/PoliMarket.Components/PoliMarket.Components.csproj",
+        "projectPath": "/Users/arquimedes/projects/polimarket-api/PoliMarket.Components/PoliMarket.Components.csproj",
         "packagesPath": "/Users/arquimedes/.nuget/packages/",
-        "outputPath": "/Users/arquimedes/projects/Actividad2/PoliMarket.Components/obj/",
+        "outputPath": "/Users/arquimedes/projects/polimarket-api/PoliMarket.Components/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "/Users/arquimedes/.nuget/NuGet/NuGet.Config"
@@ -27,8 +27,8 @@
             "framework": "net8.0",
             "targetAlias": "net8.0",
             "projectReferences": {
-              "/Users/arquimedes/projects/Actividad2/PoliMarket.Domain/PoliMarket.Domain.csproj": {
-                "projectPath": "/Users/arquimedes/projects/Actividad2/PoliMarket.Domain/PoliMarket.Domain.csproj"
+              "/Users/arquimedes/projects/polimarket-api/PoliMarket.Domain/PoliMarket.Domain.csproj": {
+                "projectPath": "/Users/arquimedes/projects/polimarket-api/PoliMarket.Domain/PoliMarket.Domain.csproj"
               }
             }
           }
@@ -69,14 +69,14 @@
         }
       }
     },
-    "/Users/arquimedes/projects/Actividad2/PoliMarket.Domain/PoliMarket.Domain.csproj": {
+    "/Users/arquimedes/projects/polimarket-api/PoliMarket.Domain/PoliMarket.Domain.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/Users/arquimedes/projects/Actividad2/PoliMarket.Domain/PoliMarket.Domain.csproj",
+        "projectUniqueName": "/Users/arquimedes/projects/polimarket-api/PoliMarket.Domain/PoliMarket.Domain.csproj",
         "projectName": "PoliMarket.Domain",
-        "projectPath": "/Users/arquimedes/projects/Actividad2/PoliMarket.Domain/PoliMarket.Domain.csproj",
+        "projectPath": "/Users/arquimedes/projects/polimarket-api/PoliMarket.Domain/PoliMarket.Domain.csproj",
         "packagesPath": "/Users/arquimedes/.nuget/packages/",
-        "outputPath": "/Users/arquimedes/projects/Actividad2/PoliMarket.Domain/obj/",
+        "outputPath": "/Users/arquimedes/projects/polimarket-api/PoliMarket.Domain/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "/Users/arquimedes/.nuget/NuGet/NuGet.Config"

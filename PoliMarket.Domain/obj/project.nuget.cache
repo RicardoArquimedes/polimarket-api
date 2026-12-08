@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "r9079SNQkNE=",
+  "dgSpecHash": "/2vC1Ep/uGg=",
   "success": true,
-  "projectFilePath": "/Users/arquimedes/projects/Actividad2/PoliMarket.Domain/PoliMarket.Domain.csproj",
+  "projectFilePath": "/Users/arquimedes/projects/polimarket-api/PoliMarket.Domain/PoliMarket.Domain.csproj",
   "expectedPackageFiles": [],
   "logs": []
 }
